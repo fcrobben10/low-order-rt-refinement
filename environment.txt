@@ -1,0 +1,6 @@
+python 3.11.9 (CPython)
+platform Windows-10-10.0.26200-SP0
+cpu Intel(R) Core(TM) Ultra 9 275HX
+numpy 2.4.4
+torch 2.11.0+cu128  cuda 12.8  cudnn 91900
+gpu NVIDIA GeForce RTX 5060 Laptop GPU
